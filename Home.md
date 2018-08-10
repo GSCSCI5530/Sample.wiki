@@ -1,7 +1,7 @@
 # Logs
 
 ***
-[[hsu | hsu]]
+* [[hsu | hsu]]
 
 
 ***
