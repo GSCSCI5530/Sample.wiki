@@ -1,6 +1,7 @@
 # Logs
 
 * [[hsu | hsu]]
+* [[HS | Note]]
 
 # Personas
 * [[xxx | xxx]]
